@@ -1,0 +1,13 @@
+service,mode,host,http_requests,posts
+Claude Team,Incognito,claude.ai,94,31
+Claude Team,Incognito,assets-proxy.anthropic.com,638,0
+Claude Team,Incognito,s-cdn.anthropic.com,2,0
+Claude Team,Incognito,api.anthropic.com,3,1
+Claude Team,Standard,claude.ai,105,36
+Claude Team,Standard,assets-proxy.anthropic.com,747,0
+Claude Team,Standard,s-cdn.anthropic.com,2,0
+Claude Team,Standard,api.anthropic.com,2,1
+ChatGPT Business,Temporary,chatgpt.com,445,30
+ChatGPT Business,Temporary,cdn.platform.openai.com,1,0
+ChatGPT Business,Standard,chatgpt.com,522,30
+ChatGPT Business,Standard,cdn.platform.openai.com,1,0

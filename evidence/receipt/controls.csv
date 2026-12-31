@@ -1,0 +1,4 @@
+trial,action,mode,observation_ms,observed_images,entered_text,clicked_send,buffer_gap
+C5a,ordinary_reload,standard,7500,1,false,false,false
+C5toggle,use_incognito,incognito,20774,0,false,false,false
+C5b,reload_same_empty_page,incognito,61734,1,false,false,false

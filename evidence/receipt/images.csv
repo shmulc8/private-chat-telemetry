@@ -1,0 +1,7 @@
+trial,page,load,ui_alias,ui_equals_rum_usr_id,title,status,mime,network,from_cache,finished,encoded_transfer_bytes,request_ms,response_ms,before_input_ms,before_send_ms,gif_body_bytes,width_px,height_px
+C1,/new?incognito=true,direct,U1,true,Claude,200,image/gif,true,false,true,60,,,8779,13485,,,
+C2,/new?incognito=true,direct,U1,true,Claude,200,image/gif,true,false,true,292,,,7383,12522,,,
+C3,/new?incognito=true,direct,U1,true,Claude,200,image/gif,true,false,true,60,,,4591,9348,,,
+C4,/new,reload,U1,true,Claude,200,image/gif,true,false,true,60,,,,,,,
+C5a,/new,reload,U2,true,Claude,200,image/gif,true,false,true,96,695,837,,,,,
+C5b,/new?incognito=true,reload,U2,true,Claude,200,image/gif,true,false,true,96,636,779,,,43,1,1

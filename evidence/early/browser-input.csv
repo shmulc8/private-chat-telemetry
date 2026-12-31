@@ -1,0 +1,4 @@
+phase,typed_characters,pointer_moves_commanded_before_typing,composer_clicks,rum_keydown_count,rum_submit_observed_count,rum_worst_duration_ms,rum_total_interactions,rum_pointer_interactions,batch_total_interactions,batch_pointer_interactions
+movement_then_typing,54,60,0,54,0,56,54,0,54,0
+clicks,0,0,5,,,,5,5,5,5
+select_all_then_typing,17,0,0,17,0,40,19,0,19,0

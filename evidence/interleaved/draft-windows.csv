@@ -1,0 +1,7 @@
+tab,action,characters,begin_ms,input_end_ms,edit_begin_ms,edit_end_ms,remaining,window_ms,batches,records,marker_hits,turn_events
+GC,type_clear,53,298,3742,,9321,0,76023,2,87,0,0
+CC,type_clear,53,297,3673,,9298,0,76030,4,54,0,0
+CS,type_backspace17,17,289,1361,37176,37511,0,66597,4,62,0,0
+CL,type_backspace17,71,289,5033,37177,37510,54,66593,4,63,0,0
+CP,insert,71,289,317,,,71,66600,4,59,0,0
+CI,idle,0,,,,,0,66603,4,52,0,0

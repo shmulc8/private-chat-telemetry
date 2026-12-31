@@ -1,0 +1,31 @@
+{
+  "scope": "Redacted manual transcription, 2026-12-28, one signed-in Business account, blank ChatGPT web home, no input",
+  "bootstrap": {
+    "plan_type": "self_serve_business_prolite",
+    "is_paid": true,
+    "format": "statsig-columns-v1",
+    "sdk": "statsig-server-core-node 0.51.1",
+    "segment_matches_context_user_customIDs_user_custom_evaluated_keys": true,
+    "same_segment_two_reloads": true,
+    "counts_by_table": {"gates": 1181, "configs": 203, "layers": 345},
+    "rows_with_id_type_ads_segment_id": [
+      {"table":"configs", "key":"856919301", "rule_id":"targetingGate", "is_user_in_experiment":false, "empty_value":true},
+      {"table":"layers", "key":"877209712", "rule_id":"default", "sample_parameters":["appearance_animation_enabled"]},
+      {"table":"layers", "key":"1402002035", "rule_id":"default", "sample_parameters":["multi_ad_navigation_enabled","conversation_ads_hydration_enabled","enable_image_gen_render_while_streaming"]},
+      {"table":"layers", "key":"4266965298", "rule_id":"targetingGate", "is_user_in_experiment":false, "sample_parameters":["preamble_streaming_context_enabled"]}
+    ],
+    "authenticated_ads_gate":{"key":"665873859","id_type":"userID","rule_id":"default","value":false,"same_result_two_reloads":true}
+  },
+  "clean_load": {
+    "http_requests":382,
+    "http_hosts":["chatgpt.com","cdn.platform.openai.com"],
+    "telemetry":"POST https://chatgpt.com/ces/v1/rgstr",
+    "response_status":202,
+    "events":131,
+    "events_with_both_segment_fields_matching_bootstrap_and_populated_email":130,
+    "selected_exposures":[
+      {"event":"statsig::layer_exposure","key":"1402002035","ruleID":"default","parameterName":"enable_image_gen_render_while_streaming"},
+      {"event":"statsig::gate_exposure","key":"665873859","ruleID":"default"}
+    ]
+  }
+}

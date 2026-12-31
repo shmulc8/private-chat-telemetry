@@ -1,0 +1,7 @@
+tab,window,account,org,view,keydown_count,submit_observed_count,typing_post_ms,typing_http,product_total,product_pointer,product_incognito,product_post_ms,product_http
+CC,1,U1,O1,V1,54,0,23716,202,57,1,true,54572,200
+CS,1,U1,O1,V2,17,0,23542,202,18,1,true,54601,200
+CS,2,U1,O1,V2,17,0,53868,202,17,0,true,54601,200
+CL,1,U1,O1,V3,71,0,23780,202,72,1,true,54741,200
+CL,2,U1,O1,V3,17,0,54006,202,17,0,true,54741,200
+CP,1,U1,O1,,,,,,1,1,true,54817,200

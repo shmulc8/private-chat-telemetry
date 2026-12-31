@@ -1,0 +1,15 @@
+run,service,host,path,unit,records_per_request,records,with_account_email,extra_nested_email_copies,email_in_shared_metadata_or_query
+1,Claude,claude.ai,/api/event_logging/v2/batch,product event,11+1,12,0,0,0
+1,Claude,claude.ai,/api/v2/rum,performance record,38+38+41,117,0,0,0
+1,Claude,claude.ai,/edge-api/page-timings,timing report,1+1,2,0,0,0
+1,Gemini,play.google.com,/log,log row,3+3+3+1+1+76+1+1,89,0,0,0
+1,ChatGPT Business,chatgpt.com,/ces/v1/rgstr,Statsig or structured event,1+200,201,200,181,0
+1,ChatGPT Business,chatgpt.com,/ces/v1/telemetry/intake,diagnostic record,6+2,8,0,0,0
+1,ChatGPT Business,chatgpt.com,/ces/statsc/flush,counter or histogram,18,18,0,0,0
+2,Claude,claude.ai,/api/event_logging/v2/batch,product event,11+1,12,0,0,0
+2,Claude,claude.ai,/api/v2/rum,performance record,39+35+42,116,0,0,0
+2,Claude,claude.ai,/edge-api/page-timings,timing report,1+1,2,0,0,0
+2,Gemini,play.google.com,/log,log row,3+2+1+1+3+76+1+1,88,0,0,0
+2,ChatGPT Business,chatgpt.com,/ces/v1/rgstr,Statsig or structured event,1+200,201,200,181,0
+2,ChatGPT Business,chatgpt.com,/ces/v1/telemetry/intake,diagnostic record,8+2,10,0,0,0
+2,ChatGPT Business,chatgpt.com,/ces/statsc/flush,counter or histogram,18,18,0,0,0

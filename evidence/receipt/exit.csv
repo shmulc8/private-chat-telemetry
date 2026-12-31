@@ -1,0 +1,11 @@
+trial,route,http_status,finished,post_after_click_ms,matching_id_records
+G1,registration,202,true,4369,22
+C1,rum,202,true,312,11
+C1,product,200,true,29727,4
+C1,product,200,true,30921,1
+G2,registration,202,true,1487,18
+C2,product,200,true,1171,4
+C2,product,200,true,2178,1
+G3,registration,202,true,10069,20
+C3,product,200,true,9699,4
+C3,product,200,true,10815,1

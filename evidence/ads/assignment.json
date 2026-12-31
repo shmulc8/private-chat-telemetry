@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-28",
+  "scope": "Redacted manual observations from a further idle Business reload in Chrome. Network.responseReceived for the first nine seconds, same origin only.",
+  "plan": "self_serve_business_prolite",
+  "truncated": false,
+  "responses": 368,
+  "document_precedes_me": true,
+  "me_segment_number_equals_statsig_context_and_custom": true,
+  "me_id_equals_statsig_userID_and_custom_account_user_id": true,
+  "hydrate_ads_segment_id_from_me_enabled": false,
+  "authenticated_ads_gate": false,
+  "account_responses_with_segment_key": ["/backend-api/me"],
+  "account_responses_without_segment_key": [
+    "/backend-api/accounts/check/v4-2023-04-27",
+    "/backend-api/wham/accounts/check",
+    "/backend-api/profiles/me"
+  ],
+  "bazaar_or_ads_route_responses": 0,
+  "app_script_scan": {
+    "path_prefix": "/cdn/assets/",
+    "status": 200,
+    "unique_scripts": 256,
+    "unreadable": 0,
+    "search": "ads_?segment(?:_?user)?_?id (case insensitive)",
+    "literal_hits": {
+      "878089.a22190da22.js": 3,
+      "602065.580e3eedf1.js": 4,
+      "903884.e061e7ee19.js": 4
+    }
+  }
+}

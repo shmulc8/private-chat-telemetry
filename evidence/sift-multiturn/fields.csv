@@ -1,0 +1,79 @@
+key,sdk_interpretation,nonempty_images,same_all_five,same_active_vs_empty_bare_url
+bk,"Beacon key, SDK version, integrity flag and suffix",5,1,1
+r,Random request number,5,0,0
+v,"Beacon key, SDK version, integrity flag and suffix",5,1,1
+cs,Host and document character set,5,1,1
+h,Host and document character set,5,1,1
+l,Language,5,1,1
+S,Sift session field (can be derived from uu),5,1,1
+ui,Account ID supplied by Claude,5,1,1
+uu,Cookie-backed Sift identifier,5,1,1
+t,Page title,5,1,1
+u,Page URL,5,0,1
+ua,"Browser, platform, vendor and product",5,1,1
+nm,MIME type and plugin counts,5,1,1
+mh,MIME type hash,5,1,1
+np,MIME type and plugin counts,5,1,1
+ph,Plugin hashes,5,1,1
+sh,Display dimensions and color depth,5,1,1
+sw,Display dimensions and color depth,5,1,1
+cd,Display dimensions and color depth,5,1,1
+p,"Browser, platform, vendor and product",5,1,1
+to,Time zone and daylight saving offsets,5,1,1
+d,Time zone and daylight saving offsets,5,1,1
+ce,Cookie and storage support,5,1,1
+tp,Touch support,5,1,1
+ol,"Online, Java and PDF viewer indicators",5,1,1
+pr,"Browser, platform, vendor and product",5,1,1
+ps,"Browser, platform, vendor and product",5,1,1
+vd,"Browser, platform, vendor and product",5,1,1
+hc,Reported CPU concurrency,5,1,1
+je,"Online, Java and PDF viewer indicators",5,1,1
+ss,Cookie and storage support,5,1,1
+ls,Cookie and storage support,5,1,1
+in,Cookie and storage support,5,1,1
+db,Cookie and storage support,5,1,1
+tl,Browser consistency checks,5,1,1
+tr,Browser consistency checks,5,1,1
+ts,Browser consistency checks,5,1,1
+tb,Browser consistency checks,5,1,1
+ab,Ad blocker check,5,1,1
+cf,Canvas rendering hash,5,1,1
+sri,"Beacon key, SDK version, integrity flag and suffix",5,1,1
+pf,Time spent gathering signals,5,0,0
+inc,Browser private browsing check,5,1,1
+bn,"Browser, platform, vendor and product",5,1,1
+ow,Outer window dimensions,5,1,1
+oh,Outer window dimensions,5,0,1
+wd,WebDriver check,5,1,1
+npe,Notification permission,5,1,1
+fph,Plugin hashes,5,1,1
+fsh,Display dimensions and color depth,5,1,1
+fsw,Display dimensions and color depth,5,1,1
+fcd,Display dimensions and color depth,5,1,1
+fp,"Browser, platform, vendor and product",5,1,1
+ftp,Touch support,5,1,1
+fhc,Reported CPU concurrency,5,1,1
+fss,Cookie and storage support,5,1,1
+fls,Cookie and storage support,5,1,1
+fin,Cookie and storage support,5,1,1
+fvch,WebGL video card hash,5,1,1
+fad,Offline audio rendering result,5,1,1
+fdm,Reported device memory,5,1,1
+fvf,"Browser, platform, vendor and product",5,1,1
+fcg,Color gamut and HDR,5,1,1
+ffc,"Forced colors, monochrome, contrast and reduced motion",5,1,1
+fm,"Forced colors, monochrome, contrast and reduced motion",5,1,1
+fc,"Forced colors, monochrome, contrast and reduced motion",5,1,1
+frm,"Forced colors, monochrome, contrast and reduced motion",5,1,1
+fhdr,Color gamut and HDR,5,1,1
+fmf,Math function results hash,5,1,1
+fa,Architecture signal,5,1,1
+fte,Touch support,5,1,1
+fts,Touch support,5,1,1
+fce,Cookie and storage support,5,1,1
+fpdf,"Online, Java and PDF viewer indicators",5,1,1
+fl,Language list hash,5,1,1
+ft,Time zone name,5,1,1
+pfe,Time spent gathering signals,5,0,1
+z,"Beacon key, SDK version, integrity flag and suffix",5,1,1

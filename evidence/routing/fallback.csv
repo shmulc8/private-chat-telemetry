@@ -1,0 +1,10 @@
+phase,t_ms,destination,transport,simulated_http,blocked_reason,retry_count,previous_http,events,account_and_org,with_conversation,with_conversation_and_incognito_true,marker,decoded_body_group
+retries,329097,claude.ai,fetch,503,,,,41,,2,0,,A
+retries,333547,claude.ai,fetch,503,,1,503,41,,2,0,,A
+retries,335588,claude.ai,fetch,503,,2,503,41,,2,0,,A
+retries,339628,browser-intake-us5-datadoghq.com,fetch,,inspector,3,503,41,38,2,0,,A
+retries,339644,browser-intake-us5-datadoghq.com,fetch,,inspector,,,39,39,1,1,retries,B
+reload,364731,browser-intake-us5-datadoghq.com,beacon,,inspector,,,,,,,,
+reload,364731,browser-intake-us5-datadoghq.com,fetch,,inspector,,,,,,,,
+refused,365796,claude.ai,fetch,403,,,,40,,2,,,C
+refused,375742,browser-intake-us5-datadoghq.com,fetch,,inspector,,,39,39,1,1,refused,D

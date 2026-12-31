@@ -1,0 +1,7 @@
+mode,host,GET,POST,websocket_created
+standard,chatgpt.com,693,41,0
+standard,cdn.platform.openai.com,2,0,0
+standard,ws.chatgpt.com,0,0,6
+temporary,chatgpt.com,731,30,0
+temporary,cdn.platform.openai.com,3,0,0
+temporary,ws.chatgpt.com,0,0,6

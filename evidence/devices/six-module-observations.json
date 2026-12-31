@@ -1,0 +1,60 @@
+{
+  "test": "Chromium UseCounter, blank local HTTP document in a fresh profile per asset, no companion helper or production configuration",
+  "browser": "Chrome 159.0.8154.113",
+  "open_only": {
+    "control": true,
+    "completed": 6,
+    "attempts": 6,
+    "additional": {
+      "V8StrictMode": 6,
+      "WebAssemblyInstantiation": 6,
+      "V8TurboFanOsrCompileStarted": 6,
+      "WebAssemblyModuleCompilation": 6
+    }
+  },
+  "session_start_empty_configuration": {
+    "control": true,
+    "completed": 6,
+    "attempts": 6,
+    "additional": {
+      "CryptoGetRandomValues": 6,
+      "V8StrictMode": 6,
+      "WebAssemblyInstantiation": 6,
+      "NavigatorUserAgent": 6,
+      "V8Document_Prerendering_AttributeGetter": 6,
+      "V8TurboFanOsrCompileStarted": 6,
+      "WebAssemblyModuleCompilation": 6
+    }
+  },
+  "repeat_empty_configuration": {
+    "control": true,
+    "positive": [
+      "HTMLCanvasElement",
+      "NavigatorDeviceMemory",
+      "NavigatorHardwareConcurrency",
+      "NavigatorLanguage",
+      "NavigatorUserAgent",
+      "WebGLDebugRendererInfo",
+      "V8WebGLRenderingContext_GetExtension_Method",
+      "HTMLCanvasGetContext",
+      "HTMLCanvasElement_2D",
+      "HTMLCanvasElement_WebGL",
+      "V8Document_Prerendering_AttributeGetter",
+      "Canvas2DGetImageData"
+    ],
+    "status": {
+      "both": 6
+    },
+    "attempts": 6,
+    "additional": {
+      "CryptoGetRandomValues": 6,
+      "V8StrictMode": 6,
+      "WebAssemblyInstantiation": 6,
+      "NavigatorUserAgent": 6,
+      "V8Document_Prerendering_AttributeGetter": 6,
+      "V8TurboFanOsrCompileStarted": 6,
+      "WebAssemblyModuleCompilation": 6
+    }
+  },
+  "status_both_meaning": "Entry returned a truthy result and called the source callback. No callback values were captured."
+}

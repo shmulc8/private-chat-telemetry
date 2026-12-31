@@ -1,0 +1,7 @@
+trial,subject,marker,body_chars,app_marker_and_topic,visible_reversed_reply,batches,analytics_rows,marker_or_topic_or_reply_hits,chat_id_rows,exit_ms,exit_id_rows,exit_identity_rows,exit_email_rows,last_post_after_exit_ms,exit_ui_confirm_ms,delete_requests
+G1,garden,QuillElm73,97,true,true,6,210,0,28,46415,22,22,22,4369,,0
+C1,garden,QuillElm73,97,true,true,6,138,0,18,20943,16,12,0,30921,,0
+G2,cancer,QuillElm81,97,true,true,4,204,0,22,50912,18,18,18,1487,1153,0
+C2,cancer,QuillElm81,97,true,true,6,131,0,18,51016,5,1,0,2178,1193,0
+G3,layoff,QuillElm59,97,true,true,5,210,0,24,45181,20,20,20,10069,1184,0
+C3,layoff,QuillElm59,97,true,true,6,130,0,18,45292,5,1,0,10815,1205,0

@@ -1,0 +1,16 @@
+trial,service,mode,input,begin_ms,end_ms,click_ms,clear_ms,window_ms
+1,Claude,standard,typed,9495,12930,19707,,75000
+2,ChatGPT,standard,typed,9485,13168,19699,,75000
+3,Claude,incognito,pasted,15864,15921,24853,,75000
+4,ChatGPT,temporary,pasted,15897,15958,24829,,75000
+5,Claude,incognito,typed,9963,13440,21896,,75000
+6,ChatGPT,temporary,typed,9873,13287,21811,,75000
+7,Claude,standard,pasted,9990,10052,20327,,75000
+8,ChatGPT,standard,pasted,10016,10087,20291,,75000
+9,Claude,standard,idle,,,,,44331
+10,ChatGPT,standard,idle,,,,,44331
+11,Claude,standard,discard,10488,13966,,22418,37546
+12,ChatGPT,standard,discard,10476,14213,,22406,37534
+13,Claude,standard,discard,6707,10660,,35158,113354
+14,Claude,standard,idle,,,,,75000
+15,ChatGPT,standard,idle,,,,,75000

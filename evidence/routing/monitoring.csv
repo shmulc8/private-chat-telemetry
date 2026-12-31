@@ -1,0 +1,5 @@
+service,mode,endpoint,batches,headers_202,also_aborted,events,account_and_conversation,including_explicit_private_true,including_submitted_message_id,keydowns,plaintext_email_matches,prompt_marker_matches
+Claude Team,Incognito,claude.ai/api/v2/rum,5,5,0,153,13,7,,52,0,0
+Claude Team,Standard,claude.ai/api/v2/rum,5,5,0,163,14,0,,52,0,0
+ChatGPT Business,Temporary,chatgpt.com/ces/v1/telemetry/intake,4,4,4,14,4,1,1,,0,0
+ChatGPT Business,Standard,chatgpt.com/ces/v1/telemetry/intake,3,3,3,11,2,0,1,,0,0

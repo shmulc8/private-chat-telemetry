@@ -1,0 +1,32 @@
+{
+  "auth_status": "logged_out",
+  "segment_present": {
+    "statsigContext": false,
+    "custom": false,
+    "customIDs": false,
+    "evaluated_keys.customIDs": false
+  },
+  "segment_definitions": {
+    "856919301": {
+      "table": "dynamic_configs",
+      "rule": "targetingGate",
+      "enrolled": false
+    },
+    "877209712": {
+      "table": "layer_configs",
+      "rule": "default",
+      "enrolled": null
+    },
+    "1402002035": {
+      "table": "layer_configs",
+      "rule": "default",
+      "enrolled": null
+    },
+    "4266965298": {
+      "table": "layer_configs",
+      "rule": "default",
+      "enrolled": null
+    }
+  },
+  "hydrate_ads_segment_id_from_me_enabled": false
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "733492.8cfcaa6f74.js",
+    "sha256": "763eb536bcfb4423580d8412fe4b0ee0b74190f33ddd0e5efd73a190fb3071d1",
+    "segment_refs": 0,
+    "bazaar_refs": 6,
+    "path": "cdn/assets/startup-v2/optimized/assets/async/733492.8cfcaa6f74.js"
+  },
+  {
+    "name": "165867.b0a48299ae.js",
+    "sha256": "e024bcd4aba4d8f7cf5a3286927afcbd0a3731a4d7de51bbf576fce0618161c5",
+    "segment_refs": 0,
+    "bazaar_refs": 1,
+    "path": "cdn/assets/startup-v2/optimized/assets/async/165867.b0a48299ae.js"
+  },
+  {
+    "name": "198764.ab0f1536d6.js",
+    "sha256": "0fc6ff5e0a9ebb16825ffff83da11a930139b989259b1fe5715ed6ba364ed4cb",
+    "segment_refs": 0,
+    "bazaar_refs": 1,
+    "path": "cdn/assets/startup-v2/optimized/assets/198764.ab0f1536d6.js"
+  },
+  {
+    "name": "63830.ea6b30044e.js",
+    "sha256": "c2b384b0d1bfa1c8727830ec25b241bc312c183d26ff78e5901d976858a8a988",
+    "segment_refs": 0,
+    "bazaar_refs": 0,
+    "path": "cdn/assets/startup-v2/optimized/assets/async/63830.ea6b30044e.js"
+  }
+]

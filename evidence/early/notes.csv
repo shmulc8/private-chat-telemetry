@@ -1,0 +1,10 @@
+experiment,measurement,count,denominator,notes
+upload,registration_with_email,763,768,Last two requests have only a combined email count
+upload,file_ID_and_email,10,768,Overlaps size and type
+upload,size_and_email,9,768,90 bytes
+upload,MIME_type_and_email,8,768,Same test file
+upload,temporary_chat_and_message_and_email,6,49,HTTP response missing
+upload,diagnostics_with_conversation_ID,4,33,Earlier sample
+upload,diagnostics_with_email,0,33,Earlier sample
+idle_recipient,events_with_email,131,132,One POST to chatgpt.com with HTTP 202
+gemini,events_aligned_with_spaced_clicks,3,3,Within 43 to 58 ms

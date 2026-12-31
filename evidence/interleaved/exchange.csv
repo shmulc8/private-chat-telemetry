@@ -1,0 +1,4 @@
+event_ms,email,user,conversation,turn_id,server_message_id,diagnostic_server_message_id,first_input_to_send_ms,diagnostic_duration_equal,trace_equal,request_equal
+20057,E1,U2,C3,M1,M1,M1,4058.9,true,true,true
+41325,E1,U2,C4,M2,M2,M2,10356,true,true,true
+66846,E1,U2,C3,M4,M3,M3,15764.9,true,true,true

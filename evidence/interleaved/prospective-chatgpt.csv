@@ -1,0 +1,5 @@
+date_ms,exchange_ms,post_ms,user,email,conversation,turn_id,server_message_id,diagnostic_server_message_id,first_input_to_send_ms,diagnostic_duration_equal,trace_equal,request_equal,exchange_http,exchange_finished
+25207,25218,51007,U2,E1,C7,M5,M5,M5,4834.4,true,true,true,202,true
+44147,44157,51107,U2,E1,C9,M8,M8,M8,17920.9,true,true,true,202,true
+63216,63225,111104,U2,E1,C9,M9,M10,M10,2491.6,true,true,true,202,true
+82604,82618,111005,U2,E1,C7,M6,M7,M7,19003.4,true,true,true,202,true

@@ -1,0 +1,14 @@
+{
+  "observed_utc": "2026-12-31T11:51:44+00:00",
+  "host": "s-cdn.anthropic.com",
+  "cname": [
+    "b-0.hexagon-cdn.com."
+  ],
+  "organization": "Sift Science, Inc.",
+  "common_name": "b-0.hexagon-cdn.com",
+  "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+  "explicit_dns_san": true,
+  "valid_from": "Nov 10 00:00:00 2026 GMT",
+  "valid_to": "Mar  6 23:59:59 2027 GMT",
+  "leaf_sha256": "1b9f1e4de524cd80728f6426411dfd21bf6ac9df0a7823001c98881580a9fca2"
+}

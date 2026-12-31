@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>What the analytics knew about eight chats</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:26px 5% 65px;max-width:1100px;color:#182e30;background:#faf9f4;font:17px/1.5 system-ui,sans-serif}header,footer,.bar,.head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}header,footer,.key,.scale,.small{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.04em;color:#426462}header,footer,.key{text-transform:uppercase}header{border-bottom:2px solid #153735;padding-bottom:15px}h1,h2{font:500 clamp(39px,6.2vw,69px)/1.03 Georgia,serif;letter-spacing:-.04em;margin:34px 0 16px}h2{font-size:32px;margin:0}p{max-width:76ch;margin:10px 0 17px}a{color:#076158}button{border:1px solid #537775;background:transparent;color:inherit;font:600 15px system-ui;padding:9px 16px;border-radius:4px;cursor:pointer}button[aria-pressed=true]{background:#153735;color:white}button:focus-visible{outline:3px solid #b96623;outline-offset:2px}section{border-top:1px solid #b9cac3;padding:22px 0 10px}.bar{margin:24px 0 18px}.head{margin:0 0 12px}.track{height:16px;background:#e2e8e2;position:relative;border-radius:3px;margin:4px 0}.track i{position:absolute;top:0;height:100%;background:#16665f;border-radius:2px}.track .send{background:#ad4b26;width:3px;top:-4px;height:24px}.track .resp{background:#6d779e;min-width:3px}.scale{display:flex;justify-content:space-between}.legend{color:#455e5e;font-size:14px;margin:4px 0 18px}.small{font-size:13px;letter-spacing:0}strong{color:#045e56}article{padding:14px 18px 1px;background:#eef1e9;margin-bottom:12px}footer{border-top:2px solid #153735;padding-top:15px;margin-top:15px}#controls{padding-top:20px}code{overflow-wrap:anywhere;font-size:14px} @media(max-width:540px){body{font-size:16px}button{padding:8px 11px}.small{font-size:12px}.head{gap:4px}}
+</style>
+<header><span>Private chat telemetry &nbsp; / &nbsp; Reproducible field notes</span><span>Chrome · 31 Dec 2026</span></header>
+<h1>What the analytics knew about eight chats</h1>
+<p>One 52-character prompt, eight sends and seven controls. Both services reported when a message was sent and which mode was on. Select a pair to see what the browser reported without including the words of the prompt.</p>
+<div class="bar"><div id="mode"><button data-v="1" aria-pressed="true">Private</button> <button data-v="0" aria-pressed="false">Standard</button></div><div id="method"><button data-v="typed" aria-pressed="true">Typed</button> <button data-v="pasted" aria-pressed="false">Pasted</button></div></div>
+<div class="legend">Seconds since reload &nbsp; · &nbsp; <b style="color:#16665f">■</b> Estimated input-to-Send window &nbsp; <b style="color:#ad4b26">┃</b> Send &nbsp; <b style="color:#6d779e">■</b> Response milestones</div>
+<main aria-live="polite"></main>
+<section id="controls"><h2>What if you never send it?</h2>
+<p>Four idle windows and three discarded drafts produced no send event. ChatGPT’s preparation request reported a draft length of 1 shortly after typing began. In the longer Claude test, the browser reported 54 keydowns after the draft had been cleared. The shorter test missed that signal.</p>
+<p><strong>A zero count appeared with and without a send.</strong> Claude’s typing report showed zero observed submissions even when we clicked Send and received a reply. The timeline uses a separate message event.</p>
+<p class="small">One account per service. Synthetic input. Event times come from client timestamps. The input window is inferred from a duration field on ChatGPT and is unavailable on Claude. Response milestones differ by product. HTTP success does not establish retention, downstream sharing or access to message content.</p></section>
+<footer><span>Standalone offline exhibit</span><span>See the repository for methods and data</span></footer>
+<script>
+const trials=TRIAL_DATA;
+const secs=n=>(n/1000).toFixed(3)+' s';
+const segment=(a,b,k)=>'<i class="'+k+'" style="left:'+a/450+'%;width:'+(b-a)/450+'%"></i>';
+function render(){
+const pick=id=>document.querySelector('#'+id+' [aria-pressed=true]').dataset.v;
+const selected=trials.filter(t=>t.input===pick('method')&&t.private===!!Number(pick('mode'))).reverse();
+document.querySelector('main').innerHTML=selected.map(t=>{
+const g=t.service==='ChatGPT',s=t.submitted_ms,r=t.render_or_first_text_ms,f=t.finish_ms;
+const details=g?
+'<strong>'+t.email_both+' events paired the email with both IDs.</strong> '+(t.private?'One also marked the chat as temporary. ':'The finish event marked the chat as standard. ')+'Another event tied the email and IDs to '+secs(t.first_input_to_send_ms)+' between first input and Send.':
+'<strong>The sent event '+(t.sent_has_cid?'included':'omitted')+' the conversation ID.</strong> A creation event carried it alongside account and organization IDs. '+t.rum_cid_account_org+' performance records repeated that combination.'+(t.private?' Seven explicitly indicated Incognito.':'');
+const method=g?'The separate preparation request reported a draft length of '+t.first_prepare_length+'. The analytics alone gave no reliable input-method label.':'The interaction totals match in two streams. '+t.total+' total minus '+t.pointer+' pointer gives '+(t.total-t.pointer)+' other interactions. '+(t.keydown?'A typing report recorded 52 keydowns.':'No typing report appeared.');
+return '<section><div class="head"><h2>'+t.service+(g?' Business':' Team')+'</h2><span class="key">'+t.mode+' · '+t.input+'</span></div><div class="track">'+(g?segment(t.begin,s,''):'')+segment(r,f,'resp')+'<i class="send" style="left:'+s/450+'%"></i></div><div class="scale"><span>0</span><span>15</span><span>30</span><span>45 s</span></div><p class="small">'+(g?'Input ≈ '+secs(t.begin):'Input start unknown')+' · Send '+secs(s)+' · '+(g?'Render ':'First text ')+secs(r)+' · '+(g?'Finish ':'Last token ')+secs(f)+'</p><article><p>'+details+'</p><p>'+method+'</p></article><p class="small">Send was '+(s-t.click_ms)+' ms after the scripted click began.'+(g?' Estimated input began '+(t.begin-t.begin_ms)+' ms after the automation started.':'')+'</p></section>'
+}).join('')}
+for(const btn of document.querySelectorAll('button'))btn.onclick=()=>{for(const b of btn.parentElement.children)b.setAttribute('aria-pressed',String(b===btn));render()};render()
+</script></html>

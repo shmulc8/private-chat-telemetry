@@ -1,0 +1,7 @@
+sequence,rgstr_events,with_email,existing_chat_url,temporary_chat_url,uploaded_file_id,submitted_message_id,http_status
+1-2,201,200,0,0,0,0,202
+3,125,124,125,0,0,0,202
+4-6,219,218,152,0,0,0,202
+7,43,43,0,0,10,0,202
+8,49,,0,17,0,8,unknown
+9,131,,0,0,0,0,202

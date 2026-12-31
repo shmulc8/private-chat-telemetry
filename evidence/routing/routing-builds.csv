@@ -1,0 +1,7 @@
+role,url,sha256
+event policy,https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/505159.3e9e3886e0.js,582a7d717df1baddab71cbb32f2635cf0c3022abff5d140a9977ce2577bf43d7
+event construction,https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/412512.c3b5e704ff.js,65678102fb7082781582cc6982acb5c88de0eca15bf1bd93b561781880e22b42
+transport,https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/344106.f96eaca6ab.js,ca322ed79652395c8619975a6af9219e82f5465d46e4fc94f7a0b470837cf6a2
+RUM configuration,https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/shared-l-p-m-w-14-BmVUI1p1.js,13190f4f525b53c6d45e5ba65e8a27726f83b4556be6012b9bb9ca1e05bf6d99
+RUM scrubbing,https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/shared-l-p-m-w-8-DIDYPf7-.js,7459f7e331cc2eaf428a3e3705d3fe42aa3d8e0d8b8cd3837261a92e6354697b
+Datadog SDK,https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/vendor-datadog-CI64af58.js,29d88746d2d11e75902a14fed2d5f3fc8177d37f4940859efff150cd2a090cde

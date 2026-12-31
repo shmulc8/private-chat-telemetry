@@ -1,0 +1,5 @@
+trial,product_events,rum_events,message_length,sent_has_cid,creation_has_cid,creation_incognito_true,rum_cid_account_org,rum_cid_same_view_as_histogram,rum_cid_incognito_true,rum_histogram_post_ms,product_total,product_pointer
+1,40,164,52,1,1,0,14,11,0,52630,54,2
+3,38,150,52,0,1,1,13,13,7,38316,3,3
+5,38,150,52,0,1,1,13,13,7,36829,55,3
+7,40,164,52,1,1,0,14,11,0,53468,2,2

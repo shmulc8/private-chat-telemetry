@@ -1,0 +1,7 @@
+service,event_ms,identity,org,conversation,message,private,post_ms,http,finished
+Claude,6685,U1,O1,C1,,true,30071,202,true
+Claude,29841,U1,O1,C1,,true,30071,202,true
+Claude,21434,U1,O1,C2,,true,48085,202,true
+ChatGPT,20057,E1,,C3,M1,true,54012,202,true
+ChatGPT,41325,E1,,C4,M2,true,54328,202,true
+ChatGPT,66846,E1,,C3,M4,true,114009,202,true

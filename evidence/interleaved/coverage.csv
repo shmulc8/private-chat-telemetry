@@ -1,0 +1,9 @@
+phase,service,tab,window_ms,batches,records,missing_bodies,truncated,marker_hits,ok_replies
+exploratory,ChatGPT,A,127957,6,134,0,false,0,2
+exploratory,Claude,A,127958,5,115,0,false,0,2
+exploratory,ChatGPT,B,127959,3,170,0,false,0,1
+exploratory,Claude,B,127961,5,92,0,false,0,1
+prospective,ChatGPT,A,148021,6,125,0,false,0,2
+prospective,Claude,A,148021,8,119,0,false,0,2
+prospective,ChatGPT,B,148021,5,136,0,false,0,2
+prospective,Claude,B,148021,5,115,0,false,0,2

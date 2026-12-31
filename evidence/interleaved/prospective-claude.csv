@@ -1,0 +1,5 @@
+date_ms,conversation,message_index,new_conversation,incognito,is_retry,had_model,product_sent_ms,sent_had_conversation,sent_length
+7495,C8,0,true,true,false,true,4934,false,45
+29762,C10,0,true,true,false,true,27323,false,45
+48175,C10,1,false,true,false,true,46890,false,45
+67700,C8,1,false,true,false,true,66574,false,45

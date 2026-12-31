@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590" role="img" aria-labelledby="title desc">
+<title id="title">Private chat timing records and click log</title>
+<desc id="desc">ChatGPT Temporary Chat and Claude Incognito are shown in separate panels. Each row shows the browser click, the performance-record estimate, and the report timestamp. Conversation aliases are paired with the redacted conversation IDs.</desc>
+<rect width="1200" height="590" rx="12" fill="#f6f7f6"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#182c39">
+<text x="32" y="40" font-size="27" fill="#182c39" font-weight="700" text-anchor="start">Which private chat did each message belong to?</text>
+<text x="32" y="68" font-size="16" fill="#415864" font-weight="400" text-anchor="start">The IDs came from the reports. Each bar runs from estimated send to report time. The small triangle marks the click.</text>
+<path d="M215.0 109 L215.0 520" fill="none" stroke="#d5dede" stroke-width="1"/>
+<text x="215.0" y="99" font-size="14" fill="#536671" font-weight="400" text-anchor="middle">0s</text>
+<path d="M273.33 109 L273.33 520" fill="none" stroke="#d5dede" stroke-width="1"/>
+<text x="273.33" y="99" font-size="14" fill="#536671" font-weight="400" text-anchor="middle">10s</text>
+<path d="M331.67 109 L331.67 520" fill="none" stroke="#d5dede" stroke-width="1"/>
+<text x="331.67" y="99" font-size="14" fill="#536671" font-weight="400" text-anchor="middle">20s</text>
+<path d="M390.0 109 L390.0 520" fill="none" stroke="#d5dede" stroke-width="1"/>
+<text x="390.0" y="99" font-size="14" fill="#536671" font-weight="400" text-anchor="middle">30s</text>
+<path d="M448.33 109 L448.33 520" fill="none" stroke="#d5dede" stroke-width="1"/>
+<text x="448.33" y="99" font-size="14" fill="#536671" font-weight="400" text-anchor="middle">40s</text>
+<path d="M506.67 109 L506.67 520" fill="none" stroke="#d5dede" stroke-width="1"/>
+<text x="506.67" y="99" font-size="14" fill="#536671" font-weight="400" text-anchor="middle">50s</text>
+<path d="M565.0 109 L565.0 520" fill="none" stroke="#d5dede" stroke-width="1"/>
+<text x="565.0" y="99" font-size="14" fill="#536671" font-weight="400" text-anchor="middle">60s</text>
+<path d="M623.33 109 L623.33 520" fill="none" stroke="#d5dede" stroke-width="1"/>
+<text x="623.33" y="99" font-size="14" fill="#536671" font-weight="400" text-anchor="middle">70s</text>
+<path d="M681.67 109 L681.67 520" fill="none" stroke="#d5dede" stroke-width="1"/>
+<text x="681.67" y="99" font-size="14" fill="#536671" font-weight="400" text-anchor="middle">80s</text>
+<path d="M740.0 109 L740.0 520" fill="none" stroke="#d5dede" stroke-width="1"/>
+<text x="740.0" y="99" font-size="14" fill="#536671" font-weight="400" text-anchor="middle">90s</text>
+<text x="32" y="133" font-size="22" fill="#182c39" font-weight="700" text-anchor="start">ChatGPT</text>
+<text x="32" y="156" font-size="16" fill="#465864" font-weight="400" text-anchor="start">Temporary Chat</text>
+<text x="32" y="177" font-size="15" fill="#465864" font-weight="400" text-anchor="start">To full reply</text>
+<text x="885" y="150" font-size="15" fill="#415864" font-weight="700" text-anchor="end">Click (ms)</text>
+<text x="1030" y="150" font-size="15" fill="#415864" font-weight="700" text-anchor="end">Estimate (ms)</text>
+<text x="1150" y="150" font-size="15" fill="#415864" font-weight="700" text-anchor="end">Gap (ms)</text>
+<path d="M243.74 203 L362.04 203" fill="none" stroke="#006c69" stroke-width="4"/>
+<polygon points="243.43,198 248.43,191 238.43,191" fill="#536671"/>
+<circle cx="243.74" cy="203" r="4.5" fill="#006c69"/>
+<path d="M362.04 196 L362.04 210" fill="none" stroke="#006c69" stroke-width="3"/>
+<text x="32" y="208" font-size="16" fill="#006c69" font-weight="700" text-anchor="start">Chat A · C7</text>
+<text x="885" y="208" font-size="16" fill="#304955" font-weight="400" text-anchor="end">4,874</text>
+<text x="1030" y="208" font-size="16" fill="#304955" font-weight="400" text-anchor="end">4,927.6</text>
+<text x="1150" y="208" font-size="16" fill="#304955" font-weight="400" text-anchor="end">+53.6</text>
+<path d="M374.35 234 L472.52 234" fill="none" stroke="#9a4222" stroke-width="4"/>
+<polygon points="374.08,229 379.08,222 369.08,222" fill="#536671"/>
+<circle cx="374.35" cy="234" r="4.5" fill="#9a4222"/>
+<path d="M472.52 227 L472.52 241" fill="none" stroke="#9a4222" stroke-width="3"/>
+<text x="32" y="239" font-size="16" fill="#9a4222" font-weight="700" text-anchor="start">Chat B · C9</text>
+<text x="885" y="239" font-size="16" fill="#304955" font-weight="400" text-anchor="end">27,271</text>
+<text x="1030" y="239" font-size="16" fill="#304955" font-weight="400" text-anchor="end">27,316.3</text>
+<text x="1150" y="239" font-size="16" fill="#304955" font-weight="400" text-anchor="end">+45.3</text>
+<path d="M488.66 265 L583.76 265" fill="none" stroke="#9a4222" stroke-width="4"/>
+<polygon points="488.32,260 493.32,253 483.32,253" fill="#536671"/>
+<circle cx="488.66" cy="265" r="4.5" fill="#9a4222"/>
+<path d="M583.76 258 L583.76 272" fill="none" stroke="#9a4222" stroke-width="3"/>
+<text x="32" y="270" font-size="16" fill="#9a4222" font-weight="700" text-anchor="start">Chat B · C9</text>
+<text x="885" y="270" font-size="16" fill="#304955" font-weight="400" text-anchor="end">46,855</text>
+<text x="1030" y="270" font-size="16" fill="#304955" font-weight="400" text-anchor="end">46,913.1</text>
+<text x="1150" y="270" font-size="16" fill="#304955" font-weight="400" text-anchor="end">+58.1</text>
+<path d="M603.36 296 L696.86 296" fill="none" stroke="#006c69" stroke-width="4"/>
+<polygon points="603.14,291 608.14,284 598.14,284" fill="#536671"/>
+<circle cx="603.36" cy="296" r="4.5" fill="#006c69"/>
+<path d="M696.86 289 L696.86 303" fill="none" stroke="#006c69" stroke-width="3"/>
+<text x="32" y="301" font-size="16" fill="#006c69" font-weight="700" text-anchor="start">Chat A · C7</text>
+<text x="885" y="301" font-size="16" fill="#304955" font-weight="400" text-anchor="end">66,538</text>
+<text x="1030" y="301" font-size="16" fill="#304955" font-weight="400" text-anchor="end">66,576.0</text>
+<text x="1150" y="301" font-size="16" fill="#304955" font-weight="400" text-anchor="end">+38.0</text>
+<text x="32" y="350" font-size="22" fill="#182c39" font-weight="700" text-anchor="start">Claude</text>
+<text x="32" y="373" font-size="16" fill="#465864" font-weight="400" text-anchor="start">Incognito</text>
+<text x="32" y="394" font-size="15" fill="#465864" font-weight="400" text-anchor="start">To first token</text>
+<text x="885" y="367" font-size="15" fill="#415864" font-weight="700" text-anchor="end">Click (ms)</text>
+<text x="1030" y="367" font-size="15" fill="#415864" font-weight="700" text-anchor="end">Estimate (ms)</text>
+<text x="1150" y="367" font-size="15" fill="#415864" font-weight="700" text-anchor="end">Gap (ms)</text>
+<path d="M243.88 420 L258.72 420" fill="none" stroke="#2c58a0" stroke-width="4"/>
+<polygon points="243.43,415 248.43,408 238.43,408" fill="#536671"/>
+<circle cx="243.88" cy="420" r="4.5" fill="#2c58a0"/>
+<path d="M258.72 413 L258.72 427" fill="none" stroke="#2c58a0" stroke-width="3"/>
+<text x="32" y="425" font-size="16" fill="#2c58a0" font-weight="700" text-anchor="start">Chat A · C8</text>
+<text x="885" y="425" font-size="16" fill="#304955" font-weight="400" text-anchor="end">4,874</text>
+<text x="1030" y="425" font-size="16" fill="#304955" font-weight="400" text-anchor="end">4,950.0</text>
+<text x="1150" y="425" font-size="16" fill="#304955" font-weight="400" text-anchor="end">+76.0</text>
+<path d="M374.46 451 L388.61 451" fill="none" stroke="#854486" stroke-width="4"/>
+<polygon points="374.08,446 379.08,439 369.08,439" fill="#536671"/>
+<circle cx="374.46" cy="451" r="4.5" fill="#854486"/>
+<path d="M388.61 444 L388.61 458" fill="none" stroke="#854486" stroke-width="3"/>
+<text x="32" y="456" font-size="16" fill="#854486" font-weight="700" text-anchor="start">Chat B · C10</text>
+<text x="885" y="456" font-size="16" fill="#304955" font-weight="400" text-anchor="end">27,271</text>
+<text x="1030" y="456" font-size="16" fill="#304955" font-weight="400" text-anchor="end">27,335.4</text>
+<text x="1150" y="456" font-size="16" fill="#304955" font-weight="400" text-anchor="end">+64.4</text>
+<path d="M488.6 482 L496.02 482" fill="none" stroke="#854486" stroke-width="4"/>
+<polygon points="488.32,477 493.32,470 483.32,470" fill="#536671"/>
+<circle cx="488.6" cy="482" r="4.5" fill="#854486"/>
+<path d="M496.02 475 L496.02 489" fill="none" stroke="#854486" stroke-width="3"/>
+<text x="32" y="487" font-size="16" fill="#854486" font-weight="700" text-anchor="start">Chat B · C10</text>
+<text x="885" y="487" font-size="16" fill="#304955" font-weight="400" text-anchor="end">46,855</text>
+<text x="1030" y="487" font-size="16" fill="#304955" font-weight="400" text-anchor="end">46,902.1</text>
+<text x="1150" y="487" font-size="16" fill="#304955" font-weight="400" text-anchor="end">+47.1</text>
+<path d="M603.43 513 L609.92 513" fill="none" stroke="#2c58a0" stroke-width="4"/>
+<polygon points="603.14,508 608.14,501 598.14,501" fill="#536671"/>
+<circle cx="603.43" cy="513" r="4.5" fill="#2c58a0"/>
+<path d="M609.92 506 L609.92 520" fill="none" stroke="#2c58a0" stroke-width="3"/>
+<text x="32" y="518" font-size="16" fill="#2c58a0" font-weight="700" text-anchor="start">Chat A · C8</text>
+<text x="885" y="518" font-size="16" fill="#304955" font-weight="400" text-anchor="end">66,538</text>
+<text x="1030" y="518" font-size="16" fill="#304955" font-weight="400" text-anchor="end">66,587.7</text>
+<text x="1150" y="518" font-size="16" fill="#304955" font-weight="400" text-anchor="end">+49.7</text>
+<path d="M32 320 L1155 320" fill="none" stroke="#c8d2d6" stroke-width="1"/>
+<text x="32" y="556" font-size="16" fill="#415864" font-weight="400" text-anchor="start">Each service had its own chats A and B. Four paired clicks on one computer. The largest gap was 76 ms.</text>
+</g></svg>

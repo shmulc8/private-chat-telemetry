@@ -1,0 +1,505 @@
+[
+  {
+    "load": "C-normal",
+    "method": "GET",
+    "url": "https://s-cdn.anthropic.com/images/<number>.gif",
+    "query": {
+      "ui": "cu1",
+      "u": "https://claude.ai/new",
+      "t": "Claude"
+    },
+    "response": {
+      "status": 200,
+      "end": "finished",
+      "cache": false,
+      "remote": true,
+      "transfer": 60,
+      "mime": "image/gif",
+      "gif": [
+        43,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "load": "C-normal",
+    "method": "POST",
+    "url": "https://claude.ai/api/v2/rum",
+    "encoding": "zlib",
+    "bytes": 7430,
+    "count": 40,
+    "selected": [
+      [
+        0,
+        {
+          "usr": {
+            "id": "cu1",
+            "organization_id": "co1"
+          }
+        }
+      ]
+    ],
+    "response": {
+      "status": 202,
+      "end": "finished",
+      "cache": false,
+      "remote": true,
+      "transfer": 306
+    }
+  },
+  {
+    "load": "C-private",
+    "method": "GET",
+    "url": "https://s-cdn.anthropic.com/images/<number>.gif",
+    "query": {
+      "ui": "cu1",
+      "u": "https://claude.ai/new?incognito=true",
+      "t": "Claude"
+    },
+    "response": {
+      "status": 200,
+      "end": "finished",
+      "cache": false,
+      "remote": true,
+      "transfer": 60,
+      "mime": "image/gif",
+      "gif": [
+        43,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "load": "C-private",
+    "method": "POST",
+    "url": "https://claude.ai/api/v2/rum",
+    "encoding": "zlib",
+    "bytes": 6943,
+    "count": 41,
+    "selected": [
+      [
+        2,
+        {
+          "usr": {
+            "id": "cu1",
+            "organization_id": "co1"
+          }
+        }
+      ]
+    ],
+    "response": {
+      "status": 202,
+      "end": "finished",
+      "cache": false,
+      "remote": true,
+      "transfer": 306
+    }
+  },
+  {
+    "load": "C-private",
+    "method": "POST",
+    "url": "https://claude.ai/api/v2/rum",
+    "encoding": "zlib",
+    "bytes": 8258,
+    "count": 37,
+    "selected": [
+      [
+        11,
+        {
+          "action": {
+            "target": {
+              "name": "chat.time_to_first_token"
+            }
+          },
+          "usr": {
+            "id": "cu1",
+            "organization_id": "co1"
+          },
+          "context": {
+            "chat.is_incognito": true,
+            "chat.conversation_uuid": "cc1",
+            "chat.message_index": 0,
+            "chat.is_new_conversation": true,
+            "duration_ms": 2499.7999999523163
+          }
+        }
+      ],
+      [
+        26,
+        {
+          "action": {
+            "target": {
+              "name": "chat.time_to_first_token"
+            }
+          },
+          "usr": {
+            "id": "cu1",
+            "organization_id": "co1"
+          },
+          "context": {
+            "chat.is_incognito": true,
+            "chat.conversation_uuid": "cc1",
+            "chat.message_index": 1,
+            "chat.is_new_conversation": false,
+            "duration_ms": 1038.699999988079
+          }
+        }
+      ]
+    ],
+    "response": {
+      "status": 202,
+      "end": "finished",
+      "cache": false,
+      "remote": true,
+      "transfer": 306
+    }
+  },
+  {
+    "load": "C-private",
+    "method": "POST",
+    "url": "https://claude.ai/api/event_logging/v2/batch",
+    "encoding": "json",
+    "bytes": 24275,
+    "count": 25,
+    "selected": [
+      [
+        8,
+        {
+          "event_type": "ProductAnalyticsEvent",
+          "event_data": {
+            "event_name": "claudeai.message.sent",
+            "account_uuid": "cu1",
+            "organization_uuid": "co1",
+            "properties": {
+              "account_uuid": "cu1",
+              "organization_uuid": "co1",
+              "incognito_mode": true,
+              "org_type": "claude_team",
+              "is_incognito": true,
+              "message_length": 56,
+              "message_index": 0,
+              "is_new_conversation": true
+            }
+          },
+          "property_keys": [
+            "account_uuid",
+            "organization_uuid",
+            "billing_type",
+            "surface",
+            "incognito_mode",
+            "version",
+            "message_index",
+            "model",
+            "model_surface",
+            "client_platform",
+            "org_type",
+            "has_attachments",
+            "has_files",
+            "has_sync_sources",
+            "is_negative",
+            "is_keep_going",
+            "is_new_conversation",
+            "has_personalized_style",
+            "include_profile_preferences",
+            "is_incognito",
+            "is_yukon_gold",
+            "artifact_pane",
+            "composer_place",
+            "screenshot_file_count",
+            "text_formatting",
+            "message_length",
+            "multiple_newline_count",
+            "single_newline_count",
+            "send_origin",
+            "chat_backend",
+            "_dual_fire",
+            "anonymous_id",
+            "service_name",
+            "path"
+          ]
+        }
+      ],
+      [
+        9,
+        {
+          "event_type": "ProductAnalyticsEvent",
+          "event_data": {
+            "event_name": "chorus.conversation_created",
+            "account_uuid": "cu1",
+            "organization_uuid": "co1",
+            "properties": {
+              "account_uuid": "cu1",
+              "organization_uuid": "co1",
+              "incognito_mode": true,
+              "conversation_uuid": "cc1"
+            }
+          },
+          "property_keys": [
+            "account_uuid",
+            "organization_uuid",
+            "billing_type",
+            "surface",
+            "incognito_mode",
+            "version",
+            "conversation_uuid",
+            "source",
+            "has_project",
+            "client_platform",
+            "_dual_fire",
+            "anonymous_id",
+            "service_name",
+            "path"
+          ]
+        }
+      ],
+      [
+        13,
+        {
+          "event_type": "ProductAnalyticsEvent",
+          "event_data": {
+            "event_name": "claudeai.message.sent",
+            "account_uuid": "cu1",
+            "organization_uuid": "co1",
+            "properties": {
+              "account_uuid": "cu1",
+              "organization_uuid": "co1",
+              "incognito_mode": true,
+              "org_type": "claude_team",
+              "is_incognito": true,
+              "message_length": 56,
+              "message_index": 1,
+              "is_new_conversation": false
+            }
+          },
+          "property_keys": [
+            "account_uuid",
+            "organization_uuid",
+            "billing_type",
+            "surface",
+            "incognito_mode",
+            "version",
+            "message_index",
+            "seconds_since_last_message",
+            "model",
+            "model_surface",
+            "client_platform",
+            "org_type",
+            "has_attachments",
+            "has_files",
+            "has_sync_sources",
+            "is_negative",
+            "is_keep_going",
+            "is_new_conversation",
+            "has_personalized_style",
+            "include_profile_preferences",
+            "is_incognito",
+            "is_yukon_gold",
+            "artifact_pane",
+            "composer_place",
+            "screenshot_file_count",
+            "text_formatting",
+            "message_length",
+            "multiple_newline_count",
+            "single_newline_count",
+            "send_origin",
+            "chat_backend",
+            "_dual_fire",
+            "anonymous_id",
+            "service_name",
+            "path"
+          ]
+        }
+      ]
+    ],
+    "response": {
+      "status": 200,
+      "end": "finished",
+      "cache": false,
+      "remote": true,
+      "transfer": 384
+    }
+  },
+  {
+    "load": "G-private",
+    "method": "POST",
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake",
+    "encoding": "json",
+    "bytes": 5897,
+    "count": 4,
+    "selected": [
+      [
+        2,
+        {
+          "usr": {
+            "user_id": "gu1"
+          },
+          "turn_analytics": {
+            "temporary_chat": true,
+            "conversation_id": "gc1",
+            "server_request_id": "gr1",
+            "turn_trace_id": "gt1",
+            "server_ste_metadata": {
+              "message_id": "gm1"
+            },
+            "time_since_prompt_sent_ms": 17590.599999964237,
+            "first_input_to_send_ms": 3359.7000000476837
+          }
+        }
+      ]
+    ],
+    "response": {
+      "status": 202,
+      "end": "failed",
+      "cache": false,
+      "remote": true
+    }
+  },
+  {
+    "load": "G-private",
+    "method": "POST",
+    "url": "https://chatgpt.com/ces/v1/telemetry/intake",
+    "encoding": "json",
+    "bytes": 4666,
+    "count": 3,
+    "selected": [
+      [
+        1,
+        {
+          "usr": {
+            "user_id": "gu1"
+          },
+          "turn_analytics": {
+            "temporary_chat": true,
+            "conversation_id": "gc1",
+            "server_request_id": "gr2",
+            "turn_trace_id": "gt2",
+            "server_ste_metadata": {
+              "message_id": "gm2"
+            },
+            "time_since_prompt_sent_ms": 19196.69999998808,
+            "first_input_to_send_ms": 4505.599999964237
+          }
+        }
+      ]
+    ],
+    "response": {
+      "status": 202,
+      "end": "failed",
+      "cache": false,
+      "remote": true
+    }
+  },
+  {
+    "load": "G-private",
+    "method": "POST",
+    "url": "https://chatgpt.com/ces/v1/rgstr",
+    "encoding": "gzip",
+    "bytes": 11950,
+    "count": 74,
+    "selected": [
+      [
+        19,
+        {
+          "eventName": "__protobuf_structured_event__",
+          "user": {
+            "userID": "gu1",
+            "email": "email1"
+          },
+          "metadata": {
+            "eventParams": {
+              "@type": "openai.buf.dev/openai/protobuf-analytics-events/protobuf_analytics_events.v1.ChatgptConversationTurnTurnExchangeComplete",
+              "conversationId": "gc1",
+              "turnId": "gm1",
+              "requestId": "gr1",
+              "turnTraceId": "gt1",
+              "serverMetadata": {
+                "messageId": "gm1",
+                "requestId": "gr1",
+                "turnTraceId": "gt1"
+              },
+              "firstInputToSendMs": 3359.7000000476837
+            }
+          }
+        }
+      ],
+      [
+        21,
+        {
+          "eventName": "__protobuf_structured_event__",
+          "user": {
+            "userID": "gu1",
+            "email": "email1"
+          },
+          "metadata": {
+            "eventParams": {
+              "@type": "openai.buf.dev/openai/protobuf-analytics-events/protobuf_analytics_events.v1.ChatgptTurnFinish",
+              "userMessageMetadata": {
+                "id": "gm1",
+                "conversation": {
+                  "id": "gc1",
+                  "isTemporary": true
+                }
+              }
+            }
+          }
+        }
+      ],
+      [
+        34,
+        {
+          "eventName": "__protobuf_structured_event__",
+          "user": {
+            "userID": "gu1",
+            "email": "email1"
+          },
+          "metadata": {
+            "eventParams": {
+              "@type": "openai.buf.dev/openai/protobuf-analytics-events/protobuf_analytics_events.v1.ChatgptConversationTurnTurnExchangeComplete",
+              "conversationId": "gc1",
+              "turnId": "gm3",
+              "requestId": "gr2",
+              "turnTraceId": "gt2",
+              "serverMetadata": {
+                "messageId": "gm2",
+                "requestId": "gr2",
+                "turnTraceId": "gt2"
+              },
+              "firstInputToSendMs": 4505.599999964237
+            }
+          }
+        }
+      ],
+      [
+        36,
+        {
+          "eventName": "__protobuf_structured_event__",
+          "user": {
+            "userID": "gu1",
+            "email": "email1"
+          },
+          "metadata": {
+            "eventParams": {
+              "@type": "openai.buf.dev/openai/protobuf-analytics-events/protobuf_analytics_events.v1.ChatgptTurnFinish",
+              "userMessageMetadata": {
+                "id": "gm3",
+                "conversation": {
+                  "id": "gc1",
+                  "isTemporary": true
+                }
+              }
+            }
+          }
+        }
+      ]
+    ],
+    "response": {
+      "status": 202,
+      "end": "finished",
+      "cache": false,
+      "remote": true,
+      "transfer": 404
+    }
+  }
+]

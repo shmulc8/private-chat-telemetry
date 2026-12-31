@@ -1,0 +1,9 @@
+service,date_ms,duration_ms,account,org,conversation,private,post_ms,http,finished
+ChatGPT,25207,20279.4,U2,,C7,true,30208,202,false
+ChatGPT,82604,16028,U2,,C7,true,83599,202,false
+Claude,7495,2545,U1,O1,C8,true,35072,202,true
+Claude,67700,1112.3,U1,O1,C8,true,77831,202,true
+ChatGPT,44147,16830.7,U2,,C9,true,45712,202,false
+ChatGPT,63216,16302.9,U2,,C9,true,64193,202,false
+Claude,29762,2426.6,U1,O1,C10,true,48444,202,true
+Claude,48175,1272.9,U1,O1,C10,true,48444,202,true

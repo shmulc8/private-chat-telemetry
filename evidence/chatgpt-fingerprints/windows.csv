@@ -1,0 +1,10 @@
+mode,action,start_ms,end_ms,main_buffer_gaps,request_and_socket_starts,jsd_posts,jsd_remote_finished_200,jsd_body,device_header_visible_on_jsd
+standard,empty_reload,0,12479,0,377,1,1,opaque,no
+standard,draft,12479,21608,0,2,0,0,,
+standard,exchange,21608,57397,0,41,0,0,,
+standard,after_exchange_reload,57397,71780,0,322,1,1,opaque,no
+temporary,toggle_on,0,7385,0,80,0,0,,
+temporary,empty_reload,7385,17386,0,299,1,1,opaque,no
+temporary,draft,17386,20961,0,2,0,0,,
+temporary,exchange,20961,53027,0,58,0,0,,
+temporary,after_exchange_reload,53027,65175,0,331,1,1,opaque,no

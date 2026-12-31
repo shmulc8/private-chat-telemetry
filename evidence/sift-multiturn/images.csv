@@ -1,0 +1,6 @@
+phase,ui_matches_rum,uu_alias,S_alias,title,keys,http_referrer,rf_present,topic_or_prompt_hit,reply_hit,standard_title_hit,chat_uuid_hit,org_uuid_hit,email_pattern_hit,remote,cache,finished,mime,body_bytes,width,height
+empty_standard_reload,1,B1,S1,Claude,78,origin,0,0,0,0,0,0,0,1,0,1,image/gif,43,1,1
+return_to_new,1,B1,S1,Claude,78,origin,0,0,0,0,0,0,0,1,0,1,image/gif,43,1,1
+empty_incognito_reload,1,B1,S1,Claude,78,origin,0,0,0,0,0,0,0,1,0,1,image/gif,43,1,1
+active_incognito_reload,1,B1,S1,Claude,78,origin,0,0,0,0,0,0,0,1,0,1,image/gif,43,1,1
+empty_incognito_same_url,1,B1,S1,Claude,78,origin,0,0,0,0,0,0,0,1,0,1,image/gif,43,1,1

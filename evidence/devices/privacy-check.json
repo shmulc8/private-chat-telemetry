@@ -1,0 +1,17 @@
+{
+  "assets": {
+    "compiled_wasm": 6,
+    "encrypted_wasm": 13,
+    "xwing_helper": 1,
+    "unclassified": 0
+  },
+  "helper_test": {
+    "browserFields": 23,
+    "defined": 23,
+    "pixelType": "Uint8ClampedArray",
+    "pixelBytes": 42240,
+    "webglContext": true,
+    "vendorString": true,
+    "rendererString": true
+  }
+}
